@@ -1,0 +1,19 @@
+# Theoretical Project Structure
+
+pipeline-forge/
+  apps/
+    api/                # Rust (Axum) – orchestrator API
+    web/                # Next.js – visual builder UI
+  crates/
+    core/               # Rust lib: data contracts & utilities
+    connector-sdk/      # Rust lib: connector interface
+  pipelines/
+    examples/           # YAML pipeline specs (MVP templates live here)
+  infra/
+    docker-compose.yml  # Local dev: Postgres, Redis, MinIO (+init)
+    .env.example
+    k8s/                # (empty now) – Helm/Flux later
+  tools/
+    justfile            # handy dev commands
+    dev.sh              # optional bootstrap script
+  README.md
